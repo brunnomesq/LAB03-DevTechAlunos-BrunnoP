@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevTech Academy — Alunos</title>
+</head>
+<body>
+  <h1>Gerenciamento de Alunos — DevTech Academy</h1>
+
+  <!-- Formulário -->
+  <form id="alunoForm">
+    <fieldset>
+      <legend>Cadastro de Aluno</legend>
+
+      <label for="nome">Nome</label>
+      <input id="nome" name="nome" type="text" required />
+
+      <label for="idade">Idade</label>
+      <input id="idade" name="idade" type="number" min="0" required />
+
+      <label for="curso">Curso</label>
+      <select id="curso" name="curso" required>
+        <option value="">Selecione…</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="Python">Python</option>
+        <option value="Java">Java</option>
+      </select>
+
+      <label for="notaFinal">Nota Final</label>
+      <input id="notaFinal" name="notaFinal" type="number" step="0.1" min="0" max="10" required />
+
+      <button id="btnSubmit" type="submit">Cadastrar</button>
+      <button id="btnCancelarEdicao" type="button" hidden>Cancelar edição</button>
+    </fieldset>
+  </form>
+
+  <p id="status"></p>
+
+  <!-- Tabela -->
+  <h2>Alunos cadastrados</h2>
+  <table border="1" width="100%">
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Idade</th>
+        <th>Curso</th>
+        <th>Nota Final</th>
+        <th>Aprovado?</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody id="tbodyAlunos"></tbody>
+  </table>
+
+  <!-- Relatórios -->
+  <h2>Relatórios</h2>
+  <div>
+    <button id="btnAprovados">Listar aprovados</button>
+    <button id="btnMediaNotas">Média das notas</button>
+    <button id="btnMediaIdades">Média das idades</button>
+    <button id="btnNomesOrdenados">Nomes em ordem alfabética</button>
+    <button id="btnQtdPorCurso">Qtd por curso</button>
+  </div>
+  <pre id="saidaRelatorios"></pre>
+
+  <script src="./aluno.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# SO/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Docker envs
+**/.env
